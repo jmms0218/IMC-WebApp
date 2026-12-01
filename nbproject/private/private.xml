@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/web/principal.jsp</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/controller/CalculoIMCServlet.java</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/web/login.jsp</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/web/historial.jsp</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/rest/ApplicationConfig.java</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/web/index.jsp</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/rest/HistorialResource.java</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/model/Usuario.java</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/controller/RegistroUsuarioServlet.java</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/web/registro.jsp</file>
+            <file>file:/C:/Users/Juan%20Monsivais/OneDrive%20-%20TROPHE/Documentos/NetBeansProjects/IMC/src/java/com/imc/controller/LoginServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
